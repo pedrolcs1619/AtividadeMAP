@@ -16,11 +16,6 @@ interface Cliente {
 }
 
 
-
-class CalculoFatura {}
-
-
-
 // Single Responsibility Principle
 
 export class InvoiceGen {
@@ -119,16 +114,16 @@ export class InvoiceGen {
 }
 
 
-const clienteExemplo = {
-    nome: "João Silva",
-    email: "joao@email.com",
-    vip: true,
-    endereco: "Rua das Flores, 123"
-};
+// const clienteExemplo = {
+//     nome: "João Silva",
+//     email: "joao@email.com",
+//     vip: true,
+//     endereco: "Rua das Flores, 123"
+// };
 
-const fatura = new InvoiceGen(clienteExemplo);
+// const fatura = new InvoiceGen(clienteExemplo);
 
-fatura.add({ nome: "Teclado Mecânico", quantidade: 1, preco: 150.00, taxa: true });
-fatura.add({ nome: "Mouse Gamer", quantidade: 1, preco: 80.00, taxa: false });
+// fatura.add({ nome: "Teclado Mecânico", quantidade: 1, preco: 150.00, taxa: true });
+// fatura.add({ nome: "Mouse Gamer", quantidade: 1, preco: 80.00, taxa: false });
 
-console.log(fatura.Main());
+// console.log(fatura.Main());
