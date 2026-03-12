@@ -23,7 +23,7 @@ class CalculoFatura {}
 
 // Single Responsibility Principle
 
-class InvoiceGen {
+export class InvoiceGen {
     private data: Item[] = [];
     private cliente: Cliente;
 

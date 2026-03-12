@@ -1,0 +1,25 @@
+{
+  "name": "map",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "tsx Test/Invoice.test.mts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pedrolcs1619/-MAP-QR-Generator.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/pedrolcs1619/-MAP-QR-Generator/issues"
+  },
+  "homepage": "https://github.com/pedrolcs1619/-MAP-QR-Generator#readme",
+  "devDependencies": {
+    "@types/node": "^25.4.0",
+    "tsx": "^4.21.0"
+  }
+}
